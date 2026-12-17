@@ -34,7 +34,7 @@ function WhatsAppIcon() {
 }
 
 function PlatformLogo({ name }) {
-  const brand = BRANDS[name] || { bg: '#6b5c45', fg: '#ffffff', short: name.slice(0, 2) };
+  const brand = BRANDS[name] || { bg: '#a9bdd6', fg: '#ffffff', short: name.slice(0, 2) };
   return (
     <span
       className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[11px] font-black"
@@ -66,7 +66,7 @@ export default function PlatformsCard() {
     <div className="px-3 pt-3 pb-1">
       <div
         className="rounded-2xl px-4 py-3 shadow-sm"
-        style={{ background: '#ffffff', border: '1px solid #e9ded0' }}
+        style={{ background: '#162238', border: '1px solid #2b3d56' }}
       >
         <button
           type="button"
@@ -75,10 +75,10 @@ export default function PlatformsCard() {
           aria-expanded={isOpen}
           aria-controls="recommended-platforms"
         >
-          <span className="text-[11px] font-extrabold uppercase tracking-[0.12em]" style={{ color: '#6b5c45' }}>
+          <span className="text-[11px] font-extrabold uppercase tracking-[0.12em]" style={{ color: '#a9bdd6' }}>
             Plateformes &amp; code promo
           </span>
-          <span className="text-[12px] font-extrabold" style={{ color: '#6b4a2f' }}>
+          <span className="text-[12px] font-extrabold" style={{ color: '#7dd3fc' }}>
             {isOpen ? 'Réduire' : 'Afficher'}
           </span>
         </button>
@@ -93,7 +93,7 @@ export default function PlatformsCard() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex min-w-0 items-center gap-2.5 rounded-2xl px-3 py-2.5 text-[13px] font-extrabold transition-opacity hover:opacity-80"
-                  style={{ color: '#2b2113', background: '#f6ece0', border: '1px solid #e9ded0' }}
+                  style={{ color: '#e2e8f0', background: '#1b2b43', border: '1px solid #2b3d56' }}
                   title={`Rejoindre ${p.name}`}
                 >
                   <PlatformLogo name={p.name} />
@@ -106,16 +106,16 @@ export default function PlatformsCard() {
               {promoCode && (
                 <div
                   className="flex shrink-0 items-center gap-2 rounded-2xl py-1.5 pl-3 pr-1.5"
-                  style={{ background: '#f6ece0', border: '2px dashed #a1703f' }}
+                  style={{ background: '#1b2b43', border: '2px dashed #38bdf8' }}
                 >
-                  <span className="font-mono text-[14px] font-extrabold tracking-wide" style={{ color: '#2b2113' }}>
+                  <span className="font-mono text-[14px] font-extrabold tracking-wide" style={{ color: '#e2e8f0' }}>
                     {promoCode}
                   </span>
                   <button
                     type="button"
                     onClick={handleCopy}
                     className="flex h-8 w-8 items-center justify-center rounded-xl transition-opacity hover:opacity-85"
-                    style={{ background: copied ? '#16a34a' : '#5c4428', color: '#ffffff' }}
+                    style={{ background: copied ? '#0e7490' : '#0e7490', color: '#ffffff' }}
                     title={`Copier le code ${promoCode}`}
                     aria-label={`Copier le code ${promoCode}`}
                   >

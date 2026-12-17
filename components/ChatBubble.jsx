@@ -32,13 +32,13 @@ export default function ChatBubble({ sender, text, children }) {
       <div
         className="max-w-[80%] px-4 py-2.5 rounded-2xl text-sm shadow-sm leading-relaxed"
         style={isUser ? {
-          background: 'linear-gradient(135deg, #15803d, #16a34a)',
+          background: 'linear-gradient(135deg, #075985, #0e7490)',
           color: '#ffffff',
           borderBottomRightRadius: '4px',
         } : {
-          background: '#ffffff',
-          color: '#292420',
-          border: '1px solid #e5dcc8',
+          background: '#162238',
+          color: '#e2e8f0',
+          border: '1px solid #2b3d56',
           borderBottomLeftRadius: '4px',
         }}
       >

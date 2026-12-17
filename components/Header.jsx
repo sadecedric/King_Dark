@@ -40,8 +40,8 @@ export default function Header() {
     <header
       className="shrink-0 flex items-center gap-3 px-4 py-3 z-10 relative shadow-lg"
       style={{
-        background: '#fdfaf2',
-        borderBottom: '1px solid #e5dcc8',
+        background: '#111c30',
+        borderBottom: '1px solid #2b3d56',
       }}
     >
       {/* Avatar */}
@@ -50,7 +50,7 @@ export default function Header() {
           src={PROFILE_IMAGE}
           alt={ASSISTANT_NAME}
           className="w-11 h-11 rounded-full object-cover"
-          style={{ border: '2px solid #16a34a' }}
+          style={{ border: '2px solid #0e7490' }}
           onError={(e) => {
             e.target.onerror = null;
             e.target.src =
@@ -59,18 +59,18 @@ export default function Header() {
         />
         <span
           className="absolute bottom-0 right-0 w-3 h-3 rounded-full"
-          style={{ background: '#22c55e', outline: '2px solid #fdfaf2' }}
+          style={{ background: '#22c55e', outline: '2px solid #111c30' }}
         />
       </div>
 
       {/* Name + status */}
       <div className="flex-1 min-w-0">
-        <p className="font-semibold text-sm truncate leading-tight" style={{ color: '#111827' }}>
+        <p className="font-semibold text-sm truncate leading-tight" style={{ color: '#f1f5f9' }}>
           {ASSISTANT_NAME}
         </p>
         <div className="flex items-center gap-1.5 mt-0.5">
           <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ background: '#22c55e' }} />
-          <span className="text-xs font-medium" style={{ color: '#16a34a' }}>En ligne</span>
+          <span className="text-xs font-medium" style={{ color: '#67e8f9' }}>En ligne</span>
         </div>
       </div>
 
@@ -79,7 +79,7 @@ export default function Header() {
         type="button"
         onClick={() => setMenuOpen((v) => !v)}
         className="shrink-0 flex items-center justify-center w-9 h-9 rounded-xl transition-colors"
-        style={{ color: '#16a34a', background: menuOpen ? 'rgba(22,163,74,0.1)' : 'transparent' }}
+        style={{ color: '#67e8f9', background: menuOpen ? 'rgba(56,189,248,0.12)' : 'transparent' }}
         aria-label="Menu"
       >
         {menuOpen ? <CloseIcon /> : <BurgerIcon />}
@@ -89,17 +89,17 @@ export default function Header() {
       {menuOpen && (
         <div
           className="absolute top-full right-3 mt-2 w-52 rounded-xl overflow-hidden z-50 shadow-xl"
-          style={{ background: '#ffffff', border: '1px solid #e5dcc8' }}
+          style={{ background: '#162238', border: '1px solid #2b3d56' }}
         >
           <button
             type="button"
             onClick={() => { setMenuOpen(false); router.push('/admin'); }}
             className="flex items-center gap-3 w-full px-4 py-3 text-sm text-left transition-colors"
-            style={{ color: '#111827' }}
-            onMouseEnter={(e) => { e.currentTarget.style.background = '#f3ede0'; }}
+            style={{ color: '#f1f5f9' }}
+            onMouseEnter={(e) => { e.currentTarget.style.background = '#23334b'; }}
             onMouseLeave={(e) => { e.currentTarget.style.background = 'transparent'; }}
           >
-            <span style={{ color: '#16a34a' }}><LockIcon /></span>{' '}Connexion Admin
+            <span style={{ color: '#67e8f9' }}><LockIcon /></span>{' '}Connexion Admin
           </button>
         </div>
       )}

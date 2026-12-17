@@ -40,16 +40,16 @@ export default function ChatInput({ onSend, disabled }) {
         disabled={disabled}
         className="flex-1 rounded-full px-4 py-2.5 text-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none"
         style={{
-          background: '#ffffff',
-          color: '#111827',
-          border: '1px solid #e5dcc8',
+          background: '#162238',
+          color: '#f1f5f9',
+          border: '1px solid #2b3d56',
         }}
         onFocus={(e) => {
-          e.target.style.borderColor = '#16a34a';
-          e.target.style.boxShadow = '0 0 0 2px rgba(22,163,74,0.2)';
+          e.target.style.borderColor = '#0e7490';
+          e.target.style.boxShadow = '0 0 0 2px rgba(56,189,248,0.25)';
         }}
         onBlur={(e) => {
-          e.target.style.borderColor = '#e5dcc8';
+          e.target.style.borderColor = '#2b3d56';
           e.target.style.boxShadow = 'none';
         }}
         autoComplete="off"
@@ -58,7 +58,7 @@ export default function ChatInput({ onSend, disabled }) {
         type="submit"
         disabled={!canSend}
         className="shrink-0 w-10 h-10 text-white rounded-full flex items-center justify-center transition-colors shadow"
-        style={{ background: canSend ? '#16a34a' : '#a89f8c', cursor: canSend ? 'pointer' : 'not-allowed' }}
+        style={{ background: canSend ? '#0e7490' : '#475569', cursor: canSend ? 'pointer' : 'not-allowed' }}
         aria-label="Envoyer"
       >
         <SendIcon />

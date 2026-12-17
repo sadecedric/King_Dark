@@ -76,7 +76,7 @@ export default function Page() {
   return (
     <div
       className="flex flex-col h-dvh max-w-md mx-auto overflow-hidden"
-      style={{ background: '#f7f2e7', color: '#292420' }}
+      style={{ background: '#0b1220', color: '#e2e8f0' }}
     >
       <div className="shrink-0 sticky top-0 z-20">
         <Header />
@@ -94,7 +94,7 @@ export default function Page() {
               onClick={() => handleSend(question)}
               disabled={isLoading}
               className="text-xs font-semibold px-3 py-2 rounded-full shadow-sm transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
-              style={{ background: '#ffffff', color: '#15803d', border: '1px solid #e5dcc8' }}
+              style={{ background: '#162238', color: '#7dd3fc', border: '1px solid #2b3d56' }}
             >
               {question}
             </button>
@@ -108,9 +108,9 @@ export default function Page() {
         {isLoading && (
           <ChatBubble sender="assistant">
             <span className="flex gap-1 items-center py-0.5">
-              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:0ms]"   style={{ background: '#16a34a' }} />
-              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:150ms]" style={{ background: '#16a34a' }} />
-              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:300ms]" style={{ background: '#16a34a' }} />
+              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:0ms]"   style={{ background: '#0e7490' }} />
+              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:150ms]" style={{ background: '#0e7490' }} />
+              <span className="w-2 h-2 rounded-full animate-bounce [animation-delay:300ms]" style={{ background: '#0e7490' }} />
             </span>
           </ChatBubble>
         )}
@@ -120,7 +120,7 @@ export default function Page() {
 
       <div
         className="shrink-0 sticky bottom-0 z-20"
-        style={{ background: '#f7f2e7', borderTop: '1px solid #e5dcc8' }}
+        style={{ background: '#0b1220', borderTop: '1px solid #2b3d56' }}
       >
         <PlatformsCard />
         <ChatInput onSend={handleSend} disabled={isLoading} />
