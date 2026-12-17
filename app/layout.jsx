@@ -1,10 +1,10 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'King Dark — Apple of Fortune',
-  description: 'Assistant Apple of Fortune — King Dark',
+  title: 'King Barki — Crash',
+  description: 'Assistant Crash — King Barki',
   icons: {
-    icon: '/apple.png',
+    icon: '/crash.png',
   },
 };
 
