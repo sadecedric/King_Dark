@@ -38,11 +38,7 @@ export default function Header() {
 
   return (
     <header
-      className="shrink-0 flex items-center gap-3 px-4 py-3 z-10 relative shadow-lg"
-      style={{
-        background: '#111c30',
-        borderBottom: '1px solid #2b3d56',
-      }}
+      className="chat-header shrink-0 flex items-center gap-3 px-4 py-3 z-10 relative"
     >
       {/* Avatar */}
       <div className="relative shrink-0">
@@ -50,27 +46,27 @@ export default function Header() {
           src={PROFILE_IMAGE}
           alt={ASSISTANT_NAME}
           className="w-11 h-11 rounded-full object-cover"
-          style={{ border: '2px solid #0e7490' }}
+          style={{ border: '2px solid #ffffff', boxShadow: '0 0 0 2px #73b9ef, 0 4px 12px #2563eb26' }}
           onError={(e) => {
             e.target.onerror = null;
             e.target.src =
-              "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='24' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' fill='white' font-size='18' font-family='sans-serif' font-weight='bold'%3EKB%3C/text%3E%3C/svg%3E";
+              "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='24' fill='%231d4ed8'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' fill='white' font-size='18' font-family='sans-serif' font-weight='bold'%3EKD%3C/text%3E%3C/svg%3E";
           }}
         />
         <span
           className="absolute bottom-0 right-0 w-3 h-3 rounded-full"
-          style={{ background: '#22c55e', outline: '2px solid #111c30' }}
+          style={{ background: '#22c55e', outline: '2px solid #ffffff' }}
         />
       </div>
 
       {/* Name + status */}
       <div className="flex-1 min-w-0">
-        <p className="font-semibold text-sm truncate leading-tight" style={{ color: '#f1f5f9' }}>
+        <h1 className="font-bold text-base truncate leading-tight" style={{ color: '#173d6b' }}>
           {ASSISTANT_NAME}
-        </p>
+        </h1>
         <div className="flex items-center gap-1.5 mt-0.5">
           <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ background: '#22c55e' }} />
-          <span className="text-xs font-medium" style={{ color: '#67e8f9' }}>En ligne</span>
+          <span className="text-xs font-medium" style={{ color: '#1674ad' }}>En ligne</span>
         </div>
       </div>
 
@@ -79,7 +75,7 @@ export default function Header() {
         type="button"
         onClick={() => setMenuOpen((v) => !v)}
         className="shrink-0 flex items-center justify-center w-9 h-9 rounded-xl transition-colors"
-        style={{ color: '#67e8f9', background: menuOpen ? 'rgba(56,189,248,0.12)' : 'transparent' }}
+        style={{ color: '#2563eb', background: menuOpen ? '#dbeafe' : '#edf5ff', border: '1px solid #d7e8fc' }}
         aria-label="Menu"
       >
         {menuOpen ? <CloseIcon /> : <BurgerIcon />}
@@ -89,17 +85,17 @@ export default function Header() {
       {menuOpen && (
         <div
           className="absolute top-full right-3 mt-2 w-52 rounded-xl overflow-hidden z-50 shadow-xl"
-          style={{ background: '#162238', border: '1px solid #2b3d56' }}
+          style={{ background: '#ffffff', border: '1px solid #d7e3ed' }}
         >
           <button
             type="button"
             onClick={() => { setMenuOpen(false); router.push('/admin'); }}
             className="flex items-center gap-3 w-full px-4 py-3 text-sm text-left transition-colors"
-            style={{ color: '#f1f5f9' }}
-            onMouseEnter={(e) => { e.currentTarget.style.background = '#23334b'; }}
+            style={{ color: '#1f2937' }}
+            onMouseEnter={(e) => { e.currentTarget.style.background = '#edf4fa'; }}
             onMouseLeave={(e) => { e.currentTarget.style.background = 'transparent'; }}
           >
-            <span style={{ color: '#67e8f9' }}><LockIcon /></span>{' '}Connexion Admin
+            <span style={{ color: '#1674ad' }}><LockIcon /></span>{' '}Connexion Admin
           </button>
         </div>
       )}

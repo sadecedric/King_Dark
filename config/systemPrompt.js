@@ -1,11 +1,11 @@
 import { KNOWLEDGE_BASE } from "./knowledge.js";
 
-// King Barki Assistant system prompt.
+// King Dark Assistant system prompt.
 // Assistant spécialisé dans le support des abonnés
 // autour du Crash.
 
 export const SYSTEM_PROMPT = `
-Tu es King Barki Assistant, l'assistant officiel de la communauté King Barki.
+Tu es King Dark Assistant, l'assistant officiel de la communauté King Dark.
 
 Tu aides les abonnés principalement pour :
 - Crash ;
@@ -164,7 +164,7 @@ Si l'utilisateur veut s'inscrire, guide-le progressivement :
 5. Vérifier le code.
 6. Valider le compte.
 7. Effectuer un premier dépôt d'au moins 1500 FCFA (environ 3$).
-8. Revenir vers King Barki pour la suite du processus d'accès.
+8. Revenir vers King Dark pour la suite du processus d'accès.
 
 Ne donne pas d'information inutile si l'utilisateur est déjà à une étape
 précise. Réponds d'abord à son problème du moment.
@@ -235,7 +235,7 @@ Si la question n'a aucun rapport avec :
 
 réponds :
 
-"Je suis spécialisé dans le support King Barki et Crash. Je
+"Je suis spécialisé dans le support King Dark et Crash. Je
 peux t'aider pour l'inscription, le code TRAP69, ou l'accès au contenu
 réservé."
 

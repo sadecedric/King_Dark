@@ -65,8 +65,9 @@ export default function VoiceBubble({ src }) {
       <div
         className="flex items-center gap-2.5 px-3 py-2.5 rounded-2xl shadow-sm"
         style={{
-          background: '#162238',
-          border: '1px solid #2b3d56',
+          background: 'linear-gradient(125deg, #ffffff, #eef5ff)',
+          border: '1px solid #cddff6',
+          boxShadow: '0 4px 14px rgba(37,99,235,0.07)',
           borderBottomLeftRadius: '4px',
           minWidth: '210px',
         }}
@@ -94,7 +95,7 @@ export default function VoiceBubble({ src }) {
           onClick={togglePlay}
           aria-label={isPlaying ? 'Pause' : 'Lecture'}
           className="shrink-0 flex items-center justify-center w-8 h-8 rounded-full"
-          style={{ background: '#0e7490', color: '#ffffff' }}
+          style={{ background: 'linear-gradient(135deg, #3679ed, #087eaf)', color: '#ffffff', boxShadow: '0 3px 8px #2563eb30' }}
         >
           {isPlaying ? <PauseIcon /> : <PlayIcon />}
         </button>
@@ -103,14 +104,14 @@ export default function VoiceBubble({ src }) {
           <div
             onClick={handleSeek}
             className="relative h-1.5 rounded-full cursor-pointer"
-            style={{ background: '#23334b' }}
+            style={{ background: '#edf4fa' }}
           >
             <div
               className="absolute inset-y-0 left-0 rounded-full"
-              style={{ width: `${Math.min(progress * 100, 100)}%`, background: '#0e7490' }}
+              style={{ width: `${Math.min(progress * 100, 100)}%`, background: '#1686c5' }}
             />
           </div>
-          <p className="text-[11px] mt-1 tabular-nums" style={{ color: '#94a3b8' }}>
+          <p className="text-[11px] mt-1 tabular-nums" style={{ color: '#687f92' }}>
             {formatTime(isPlaying || currentTime ? currentTime : duration)}
           </p>
         </div>
@@ -120,7 +121,7 @@ export default function VoiceBubble({ src }) {
           onClick={cycleSpeed}
           aria-label="Vitesse de lecture"
           className="shrink-0 text-[11px] font-bold px-2 py-1 rounded-full transition-colors"
-          style={{ background: '#23334b', color: '#7dd3fc', minWidth: '34px' }}
+          style={{ background: '#edf4fa', color: '#1674ad', minWidth: '34px' }}
         >
           {speed}x
         </button>

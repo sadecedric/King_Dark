@@ -38,18 +38,18 @@ export default function ChatInput({ onSend, disabled }) {
         onKeyDown={handleKeyDown}
         placeholder="Écris ton message..."
         disabled={disabled}
-        className="flex-1 rounded-full px-4 py-2.5 text-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none"
+        className="min-w-0 flex-1 rounded-full px-4 py-2.5 text-sm transition-all disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none"
         style={{
-          background: '#162238',
-          color: '#f1f5f9',
-          border: '1px solid #2b3d56',
+          background: '#f4f8fe',
+          color: '#1f2937',
+          border: '1px solid #d7e3ed',
         }}
         onFocus={(e) => {
-          e.target.style.borderColor = '#0e7490';
-          e.target.style.boxShadow = '0 0 0 2px rgba(56,189,248,0.25)';
+          e.target.style.borderColor = '#1686c5';
+          e.target.style.boxShadow = '0 0 0 2px rgba(22,134,197,0.18)';
         }}
         onBlur={(e) => {
-          e.target.style.borderColor = '#2b3d56';
+          e.target.style.borderColor = '#d7e3ed';
           e.target.style.boxShadow = 'none';
         }}
         autoComplete="off"
@@ -58,7 +58,7 @@ export default function ChatInput({ onSend, disabled }) {
         type="submit"
         disabled={!canSend}
         className="shrink-0 w-10 h-10 text-white rounded-full flex items-center justify-center transition-colors shadow"
-        style={{ background: canSend ? '#0e7490' : '#475569', cursor: canSend ? 'pointer' : 'not-allowed' }}
+        style={{ background: canSend ? 'linear-gradient(135deg, #3679ed, #087eaf)' : '#b7c9dc', boxShadow: canSend ? '0 4px 12px #2563eb40' : 'none', cursor: canSend ? 'pointer' : 'not-allowed' }}
         aria-label="Envoyer"
       >
         <SendIcon />

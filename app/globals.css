@@ -3,8 +3,8 @@
 html, body {
   height: 100%;
   margin: 0;
-  background: #0b1220;
-  color: #e2e8f0;
+  background: #e9f0fa;
+  color: #243447;
 }
 
 /* ── Markdown ─────────────────────────────────────────────────────────────── */
@@ -13,13 +13,13 @@ html, body {
 .markdown > *:last-child  { margin-bottom: 0; }
 .markdown p               { margin-bottom: 0.5rem; }
 .markdown p:last-child    { margin-bottom: 0; }
-.markdown strong          { font-weight: 700; color: #7dd3fc; }
+.markdown strong          { font-weight: 700; color: #1674ad; }
 .markdown ul   { list-style: disc;    margin-left: 1.25rem; margin-bottom: 0.5rem; }
 .markdown ol   { list-style: decimal; margin-left: 1.25rem; margin-bottom: 0.5rem; }
 .markdown li   { margin-bottom: 0.25rem; line-height: 1.5; }
 .markdown li:last-child { margin-bottom: 0; }
-.markdown a       { color: #7dd3fc; text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
-.markdown a:hover { color: #0e7490; }
+.markdown a       { color: #1674ad; text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+.markdown a:hover { color: #1686c5; }
 
 /* ── Shimmer animation ────────────────────────────────────────────────────── */
 @keyframes shimmer {
@@ -27,7 +27,7 @@ html, body {
   100% { background-position:  200% center; }
 }
 .shimmer {
-  background: linear-gradient(90deg, #475569, #0e7490, #818cf8, #0e7490, #475569);
+  background: linear-gradient(90deg, #a4b8c8, #1686c5, #60a5fa, #1686c5, #a4b8c8);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -39,4 +39,65 @@ html, body {
 @keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:0.3} }
 .pulse-dot { animation: pulse-dot 1.5s ease-in-out infinite; }
 
-input::placeholder { color: #94a3b8; }
+input::placeholder { color: #687f92; }
+
+/* Light blue surfaces with soft depth and warm accents. */
+.chat-shell {
+  color: #243447;
+  background: #edf4fc;
+  box-shadow: 0 0 70px rgba(45, 80, 130, 0.12);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.chat-wallpaper {
+  background:
+    radial-gradient(ellipse at 5% 8%, #bddfff70, transparent 55%),
+    radial-gradient(ellipse at 100% 70%, #d8d1fa55, transparent 55%),
+    linear-gradient(160deg, #eff7ff, #eaf1fb 65%, #f1f5fc);
+  scrollbar-width: thin;
+  scrollbar-color: #b7cfe8 transparent;
+}
+.chat-header {
+  background: linear-gradient(115deg, #ffffff 15%, #edf5ff 75%, #e5f2ff);
+  border-bottom: 1px solid #cbdff4;
+  box-shadow: 0 4px 20px rgba(39, 88, 148, 0.08);
+}
+.chat-header::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, #2563eb, #38bdf8 65%, #a5b4fc);
+}
+.chat-footer {
+  background: linear-gradient(180deg, #f5f9ff, #ffffff);
+  border-top: 1px solid #d1e2f5;
+  box-shadow: 0 -6px 24px rgba(49, 88, 140, 0.06);
+}
+.quick-reply {
+  color: #245ba4;
+  background: linear-gradient(135deg, #ffffff, #f0f6ff);
+  border: 1px solid #c7dcf5;
+  box-shadow: 0 2px 6px rgba(39, 88, 148, 0.05);
+  transition: background 160ms, box-shadow 160ms, transform 160ms;
+}
+.platforms-panel {
+  background: linear-gradient(135deg, #ffffff, #f4f8ff);
+  border: 1px solid #d3e2f5;
+  box-shadow: 0 5px 18px rgba(39, 88, 148, 0.07), inset 0 1px 0 #ffffff;
+}
+.platform-link {
+  transition: box-shadow 160ms, transform 160ms;
+}
+button:focus-visible, a:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  .quick-reply:hover:not(:disabled), .platform-link:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.14);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .quick-reply, .platform-link { transition: none; }
+}

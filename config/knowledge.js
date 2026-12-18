@@ -1,11 +1,11 @@
-// Base de connaissances King Barki — Crash
+// Base de connaissances King Dark — Crash
 // Les informations ci-dessous sont utilisées comme référence par le chatbot.
 // Toute information absente de cette base ne doit pas être inventée.
 
 export const KNOWLEDGE_BASE = `
-=== King Barki — CRASH ===
+=== King Dark — CRASH ===
 
-King Barki accompagne ses abonnés autour du jeu Crash disponible
+King Dark accompagne ses abonnés autour du jeu Crash disponible
 sur 1xBet et WinWin.
 
 L'objectif principal du chatbot est d'aider les abonnés à comprendre le
@@ -244,18 +244,18 @@ Il doit rappeler, quand c'est pertinent :
 perdre. Aucun gain n'est garanti."
 
 ==================================================
-=== CHAÎNE WHATSAPP King Barki ===
+=== CHAÎNE WHATSAPP King Dark ===
 ==================================================
 
 Nom :
-King Barki
+King Dark
 
 Lien officiel :
 https://whatsapp.com/channel/0029VbAiQNM2ER6nijGMVu0b
 
 Message d'invitation :
 
-"Pour accéder au contenu et aux informations réservées de King Barki,
+"Pour accéder au contenu et aux informations réservées de King Dark,
 inscris-toi avec le code TRAP69 et effectue un premier dépôt d'au moins
 1500 FCFA (environ 3$). Une fois les conditions remplies, tu obtiens l'accès
 réservé. 🚀🔥"
