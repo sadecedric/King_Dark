@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { PLATFORMS, WHATSAPP_URL } from '@/lib/config';
 
 const BRANDS = {
@@ -137,6 +138,7 @@ export default function PlatformsCard() {
             </div>
           </div>
         )}
+        <Link href="/verification" className="mt-2.5 flex justify-center rounded-xl px-3 py-2 text-sm font-bold text-white" style={{ background: '#b66d5c' }}>✨ Vérifier mon compte</Link>
       </div>
     </div>
   );
